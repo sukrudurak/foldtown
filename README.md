@@ -27,7 +27,7 @@ npx skills add sukrudurak/foldtown
 /plugin install foldtown@foldtown
 ```
 
-**Claude app:** download `foldtown.skill` from the [latest release](https://github.com/sukrudurak/foldtown/releases/latest) and add it as a skill.
+**Claude app:** download [`foldtown.skill`](https://github.com/sukrudurak/foldtown/raw/main/foldtown.skill) and add it as a skill.
 
 ## Use it
 
