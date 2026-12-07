@@ -1,0 +1,10 @@
+{
+  "name": "foldtown",
+  "description": "Pop-up paper diorama films and scenes made in code: cardstock pieces fold up on hinges, amber shadows, macro-lens blur, an optional British narrator and captions.",
+  "version": "1.0.0",
+  "author": { "name": "Sukru Durak", "url": "https://sukrubejan.com" },
+  "homepage": "https://github.com/sukrudurak/foldtown",
+  "repository": "https://github.com/sukrudurak/foldtown",
+  "license": "MIT",
+  "keywords": ["three.js", "animation", "papercraft", "pop-up", "video", "education", "skill"]
+}

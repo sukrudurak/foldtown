@@ -1,0 +1,13 @@
+{
+  "name": "foldtown",
+  "owner": { "name": "Sukru Durak", "url": "https://sukrubejan.com" },
+  "metadata": { "description": "Foldtown: pop-up paper films made in code", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "foldtown",
+      "source": "./",
+      "description": "Pop-up paper diorama films and scenes made in code, with narrator and captions.",
+      "version": "1.0.0"
+    }
+  ]
+}
